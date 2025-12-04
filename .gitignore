@@ -1,0 +1,25 @@
+# 编译输出目录
+output/
+
+# Visual Studio 临时文件
+.vs/
+*.user
+*.suo
+*.vcxproj.filters
+
+# 编译中间文件
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+
+# 旧版本编译产物（如果在根目录）
+relay_monitor.exe
+relay_monitor.obj
+test_api.exe
+test_api.obj
+
+# Windows 临时文件
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,36 @@
+# RelayPulse Monitor 配置文件
+
+# API 配置
+api:
+  # API 基础 URL
+  url: https://relaypulse.top/api/status
+  # 查询参数
+  provider: vip5
+  service: relay
+
+# 监控配置
+monitor:
+  # 轮询间隔（毫秒）
+  poll_interval: 5000
+
+# HTTP 配置
+http:
+  # 连接超时（毫秒）
+  connect_timeout: 10000
+  # 发送超时（毫秒）
+  send_timeout: 10000
+  # 接收超时（毫秒）
+  receive_timeout: 10000
+  # 最大响应大小（字节）
+  max_response_size: 10485760
+
+# 显示配置
+display:
+  # 应用标题
+  app_title: RelayPulse Monitor
+  # 初始化提示文本
+  init_text: 初始化...
+  # 连接中提示文本
+  connecting_text: 正在连接...
+  # 网络错误提示
+  network_error_text: 网络错误，请检查连接
